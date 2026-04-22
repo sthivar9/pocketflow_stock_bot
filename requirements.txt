@@ -2,3 +2,4 @@ pocketflow
 requests
 python-telegram-bot
 yfinance
+python-dotenv
