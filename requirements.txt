@@ -1,0 +1,4 @@
+pocketflow
+requests
+python-telegram-bot
+yfinance
